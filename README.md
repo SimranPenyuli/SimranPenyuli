@@ -2,7 +2,7 @@
 
 ### 🎓 CSE Student 
 
-I'm a Computer Science Engineering student interested in **Data, AI/ML, and problem solving**.
+I'm a Computer Science Engineering student interested in **Tech, AI/ML, and problem solving**.
 
 I enjoy building projects, learning new technologies, and improving my coding skills step by step.
 
@@ -38,8 +38,8 @@ I enjoy building projects, learning new technologies, and improving my coding sk
 ### 🤖 AI Disease Classifier
 An AI-based system for disease classification using symptoms, with medicine recommendations and nearby availability tracking.
 
-### 💬 Online Debate Platform
-A frontend project designed for an interactive online debate experience.
+### 💬 SETU - Unified Police and Citizen platform
+A platform which connects police and citizen and helps to solve and manage complaints.
 
 ### 🎟️ EventEase
 An event management system focused on event registration and booking.
@@ -49,8 +49,8 @@ An event management system focused on event registration and booking.
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms
-- Python
-- Data Analytics & Machine Learning
+- Java
+- AI & Machine Learning
 - Problem Solving
 - Web Development
 
